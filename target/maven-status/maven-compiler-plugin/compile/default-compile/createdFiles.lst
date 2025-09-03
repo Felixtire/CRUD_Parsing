@@ -1,8 +1,0 @@
-persistence/TaskRepository.class
-com/exemplo/App.class
-service/TaskService.class
-domain/Task.class
-domain/InvalidTask.class
-domain/Status.class
-persistence/TaskRepository$1.class
-service/EmptyLIst.class
